@@ -15,10 +15,10 @@
     <a href="https://github.com/yannskuyy091">
       <img src="https://img.shields.io/badge/GitHub-yannskuyy091-181717?style=for-the-badge&logo=github" alt="GitHub" />
     </a>
-    <a href="https://instagram.com/">
+    <a href="https://www.instagram.com/rythm.lyy">
       <img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
     </a>
-    <a href="mailto:emailkamu@example.com">
+    <a href="mailto:yannskuyy091@zohomail.com">
       <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -29,12 +29,12 @@
 
 ### 🚀 About Me
 
-Halo! Saya **Hayyanda Pratama (Yann)**, seorang penggiat teknologi yang tertarik pada pengembangan web, eksplorasi sistem Android, serta automasi.
+Hi there! I'm **Hayyanda Pratama (Yann)**, a tech enthusiast passionate about web development, Android system exploration, and automation.
 
-- 🔭 Saat ini fokus mengeksplorasi **Web Development**, **Shell Scripting**, dan **Android System Optimization**.
-- 🌱 Terus belajar membangun proyek yang efisien, fungsional, dan memiliki tampilan modern.
-- 💡 Suka mengulik konfigurasi sistem hingga ke level mendalam dan berbagi solusi teknis.
-- 📫 Terbuka untuk kolaborasi proyek atau diskusi seputar teknologi.
+- 🔭 Currently focusing on **Web Development**, **Shell Scripting**, and **Android System Optimization**.
+- 🌱 Constantly learning to build efficient, functional projects with clean and modern interfaces.
+- 💡 Enjoying deep-dive system configurations and sharing practical technical solutions.
+- 📫 Open to project collaborations or tech-related discussions.
 
 ---
 
@@ -78,11 +78,11 @@ Halo! Saya **Hayyanda Pratama (Yann)**, seorang penggiat teknologi yang tertarik
 
 ### 📌 Featured Focus
 
-| Area | Deskripsi |
+| Area | Description |
 | :--- | :--- |
-| **Web Development** | Membangun halaman web responsif, manajemen database, dan konfigurasi server. |
-| **Android & Linux** | Eksplorasi kernel, shell scripting, manajemen modul, dan optimalisasi performa perangkat. |
-| **Open Source** | Mengarsipkan konfigurasi, skrip utilitas, dan proyek eksperimental di GitHub. |
+| **Web Development** | Building responsive web pages, database management, and server configurations. |
+| **Android & Linux** | Exploring kernels, shell scripting, module management, and device performance optimization. |
+| **Open Source** | Archiving configurations, utility scripts, and experimental projects on GitHub. |
 
 ---
 
